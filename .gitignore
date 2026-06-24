@@ -1,0 +1,33 @@
+node_modules/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Private working data
+raw/
+private/
+secrets/
+sessions/
+profiles/
+cookies/
+exports/private/
+
+# Browser and network traces
+*.har
+*.log
+*.sqlite
+*.sqlite3
+*.ldb
+*.localstorage
+
+# Local build outputs
+coverage/
+dist/
+tmp/
+temp/
+
+# OS/editor
+.idea/
+.vscode/
+~$*

@@ -1,0 +1,187 @@
+[
+  {
+    "id": "V-001",
+    "title": "AI Operations Manager",
+    "company": "Internal Tools Studio",
+    "salary_min": 200000,
+    "salary_max": 250000,
+    "work_format": "remote",
+    "score": 85,
+    "decision": "Первый приоритет",
+    "recommended_resume": "AI Automation",
+    "main_plus": "Сильное совпадение: AI/automation + operations + измеримый процесс.",
+    "main_risk": "Проверить реальный scope и ожидания по самостоятельности.",
+    "ats_keywords": [
+      "AI operations",
+      "workflow automation",
+      "no-code automation",
+      "dashboards",
+      "process control",
+      "Operations"
+    ],
+    "hard_stops": [],
+    "source_url": "https://example.com/vacancy/001"
+  },
+  {
+    "id": "V-002",
+    "title": "No-code Automation Specialist",
+    "company": "Workflow Lab",
+    "salary_min": 160000,
+    "salary_max": 220000,
+    "work_format": "remote",
+    "score": 80,
+    "decision": "Первый приоритет",
+    "recommended_resume": "AI Automation",
+    "main_plus": "Сильное совпадение: AI/automation + operations + измеримый процесс.",
+    "main_risk": "Проверить реальный scope и ожидания по самостоятельности.",
+    "ats_keywords": [
+      "AI operations",
+      "workflow automation",
+      "no-code automation",
+      "dashboards",
+      "process control",
+      "Operations"
+    ],
+    "hard_stops": [],
+    "source_url": "https://example.com/vacancy/002"
+  },
+  {
+    "id": "V-003",
+    "title": "Business Operations Manager",
+    "company": "OpsTech Services",
+    "salary_min": 180000,
+    "salary_max": 230000,
+    "work_format": "hybrid",
+    "score": 35,
+    "decision": "Можно рассмотреть",
+    "recommended_resume": "Operations Manager",
+    "main_plus": "Есть полезный operations/process контур.",
+    "main_risk": "Office/hybrid format",
+    "ats_keywords": [
+      "dashboards",
+      "process control",
+      "cost control",
+      "Operations",
+      "Analytics/reporting",
+      "Human-in-the-loop"
+    ],
+    "hard_stops": [],
+    "source_url": "https://example.com/vacancy/003"
+  },
+  {
+    "id": "V-004",
+    "title": "Founder Office Assistant",
+    "company": "Product Studio",
+    "salary_min": 120000,
+    "salary_max": 160000,
+    "work_format": "remote",
+    "score": 70,
+    "decision": "Только как подработка",
+    "recommended_resume": "Assistant",
+    "main_plus": "Роль может быть спокойной и гибкой.",
+    "main_risk": "Ниже основной зарплатной стратегии.",
+    "ats_keywords": [
+      "workflow automation",
+      "dashboards",
+      "process control",
+      "AI operations",
+      "Operations",
+      "Analytics/reporting"
+    ],
+    "hard_stops": [],
+    "source_url": "https://example.com/vacancy/004"
+  },
+  {
+    "id": "V-005",
+    "title": "Sales Operations Manager",
+    "company": "Lead Factory",
+    "salary_min": 180000,
+    "salary_max": 260000,
+    "work_format": "remote",
+    "score": 40,
+    "decision": "Не откликать",
+    "recommended_resume": "Не откликать",
+    "main_plus": "Есть отдельные полезные сигналы, но core роли не совпадает со стратегией.",
+    "main_risk": "Sales / lead generation as core",
+    "ats_keywords": [
+      "process control",
+      "Operations",
+      "Remote fit",
+      "Salary fit"
+    ],
+    "hard_stops": [
+      "Sales / lead generation as core"
+    ],
+    "source_url": "https://example.com/vacancy/005"
+  },
+  {
+    "id": "V-006",
+    "title": "Support Operations Lead",
+    "company": "Helpdesk Cloud",
+    "salary_min": 150000,
+    "salary_max": 190000,
+    "work_format": "remote",
+    "score": 30,
+    "decision": "Не откликать",
+    "recommended_resume": "Не откликать",
+    "main_plus": "Есть отдельные полезные сигналы, но core роли не совпадает со стратегией.",
+    "main_risk": "Support/helpdesk as core",
+    "ats_keywords": [
+      "process control",
+      "Operations",
+      "Remote fit",
+      "Salary fit"
+    ],
+    "hard_stops": [
+      "Support/helpdesk as core",
+      "24/7 or night shifts"
+    ],
+    "source_url": "https://example.com/vacancy/006"
+  },
+  {
+    "id": "V-007",
+    "title": "Python Automation Developer",
+    "company": "Backend Automation Team",
+    "salary_min": 220000,
+    "salary_max": 320000,
+    "work_format": "remote",
+    "score": 50,
+    "decision": "Не откликать",
+    "recommended_resume": "Не откликать",
+    "main_plus": "Есть отдельные полезные сигналы, но core роли не совпадает со стратегией.",
+    "main_risk": "Developer role as core",
+    "ats_keywords": [
+      "workflow automation",
+      "AI operations",
+      "Remote fit",
+      "Salary fit"
+    ],
+    "hard_stops": [
+      "Developer role as core"
+    ],
+    "source_url": "https://example.com/vacancy/007"
+  },
+  {
+    "id": "V-008",
+    "title": "Operations Coordinator",
+    "company": "Remote Education Platform",
+    "salary_min": 130000,
+    "salary_max": 170000,
+    "work_format": "remote",
+    "score": 70,
+    "decision": "Можно рассмотреть",
+    "recommended_resume": "Operations Manager",
+    "main_plus": "Есть полезный operations/process контур.",
+    "main_risk": "Нужно уточнить, насколько роль близка к automation/AI.",
+    "ats_keywords": [
+      "workflow automation",
+      "dashboards",
+      "process control",
+      "cost control",
+      "AI operations",
+      "Operations"
+    ],
+    "hard_stops": [],
+    "source_url": "https://example.com/vacancy/008"
+  }
+]

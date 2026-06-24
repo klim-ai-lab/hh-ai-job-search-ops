@@ -1,0 +1,38 @@
+{
+  "project": "hh-ai-job-search-ops",
+  "version": "0.1.0",
+  "language": "ru",
+  "human_approval_required_for_external_actions": true,
+  "agents": [
+    {
+      "id": "market_researcher",
+      "role": "Collects and normalizes vacancy data from approved sources.",
+      "inputs": ["search_slot"],
+      "outputs": ["normalized_vacancies"]
+    },
+    {
+      "id": "vacancy_scorer",
+      "role": "Applies explainable rules, hard stops and salary fit checks.",
+      "inputs": ["normalized_vacancies", "scoring_rules"],
+      "outputs": ["scored_vacancies"]
+    },
+    {
+      "id": "cover_letter_writer",
+      "role": "Drafts cover letters only for vacancies that pass the filter.",
+      "inputs": ["scored_vacancy", "resume_angle", "ats_keywords"],
+      "outputs": ["cover_letter_draft"]
+    },
+    {
+      "id": "quality_reviewer",
+      "role": "Checks drift, unsupported claims and hidden stop factors.",
+      "inputs": ["scored_vacancy", "cover_letter_draft"],
+      "outputs": ["review_result"]
+    },
+    {
+      "id": "tracker_operator",
+      "role": "Updates statuses and prepares the manual approval queue.",
+      "inputs": ["review_result"],
+      "outputs": ["tracker_update", "daily_summary"]
+    }
+  ]
+}

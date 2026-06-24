@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HH AI Job Search Ops — Demo Dashboard</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f8fb;
+      --card: #ffffff;
+      --line: #dbe1ea;
+      --text: #111827;
+      --muted: #64748b;
+      --accent: #2563eb;
+      --good: #047857;
+      --warn: #b45309;
+      --bad: #b91c1c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 40px 24px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 32px;
+      line-height: 1.15;
+    }
+    p {
+      margin: 0;
+      color: var(--muted);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin: 28px 0;
+    }
+    .metric {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--card);
+      padding: 16px;
+    }
+    .metric strong {
+      display: block;
+      margin-top: 8px;
+      font-size: 30px;
+      line-height: 1;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      overflow: hidden;
+      border-radius: 8px;
+      background: var(--card);
+      border: 1px solid var(--line);
+    }
+    th, td {
+      padding: 12px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+      font-size: 14px;
+    }
+    th {
+      color: var(--muted);
+      font-weight: 700;
+      background: #f1f5f9;
+    }
+    tr:last-child td { border-bottom: 0; }
+    .score {
+      font-weight: 700;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+    .priority { color: var(--good); font-weight: 700; }
+    .review { color: var(--warn); font-weight: 700; }
+    .reject { color: var(--bad); font-weight: 700; }
+    @media (max-width: 760px) {
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      main { padding: 28px 16px; }
+      table { display: block; overflow-x: auto; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>HH AI Job Search Ops</h1>
+    <p>Синтетический dashboard: скоринг вакансий, решения, риски и очередь на ручное подтверждение.</p>
+
+    <section class="grid" aria-label="Summary metrics">
+      <div class="metric"><span>Первый приоритет</span><strong>2</strong></div>
+      <div class="metric"><span>Можно рассмотреть</span><strong>2</strong></div>
+      <div class="metric"><span>Только как подработка</span><strong>1</strong></div>
+      <div class="metric"><span>Не откликать</span><strong>3</strong></div>
+    </section>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Вакансия</th>
+          <th>Score</th>
+          <th>Решение</th>
+          <th>Резюме</th>
+          <th>Риск</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>V-001</td>
+          <td>AI Operations Manager<br><small>Internal Tools Studio</small></td>
+          <td class="score">85</td>
+          <td class="priority">Первый приоритет</td>
+          <td>AI Automation</td>
+          <td>Проверить реальный scope и ожидания по самостоятельности.</td>
+        </tr>
+        <tr>
+          <td>V-002</td>
+          <td>No-code Automation Specialist<br><small>Workflow Lab</small></td>
+          <td class="score">80</td>
+          <td class="priority">Первый приоритет</td>
+          <td>AI Automation</td>
+          <td>Проверить реальный scope и ожидания по самостоятельности.</td>
+        </tr>
+        <tr>
+          <td>V-004</td>
+          <td>Founder Office Assistant<br><small>Product Studio</small></td>
+          <td class="score">70</td>
+          <td class="review">Только как подработка</td>
+          <td>Assistant</td>
+          <td>Ниже основной зарплатной стратегии.</td>
+        </tr>
+        <tr>
+          <td>V-008</td>
+          <td>Operations Coordinator<br><small>Remote Education Platform</small></td>
+          <td class="score">70</td>
+          <td class="review">Можно рассмотреть</td>
+          <td>Operations Manager</td>
+          <td>Нужно уточнить, насколько роль близка к automation/AI.</td>
+        </tr>
+        <tr>
+          <td>V-007</td>
+          <td>Python Automation Developer<br><small>Backend Automation Team</small></td>
+          <td class="score">50</td>
+          <td class="reject">Не откликать</td>
+          <td>Не откликать</td>
+          <td>Developer role as core</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>

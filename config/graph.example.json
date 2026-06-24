@@ -1,0 +1,29 @@
+{
+  "project": "hh-ai-job-search-ops",
+  "nodes": [
+    "search_slot",
+    "market_researcher",
+    "vacancy_scorer",
+    "cover_letter_writer",
+    "quality_reviewer",
+    "tracker_operator",
+    "human_approval"
+  ],
+  "edges": [
+    ["search_slot", "market_researcher"],
+    ["market_researcher", "vacancy_scorer"],
+    ["vacancy_scorer", "cover_letter_writer"],
+    ["cover_letter_writer", "quality_reviewer"],
+    ["quality_reviewer", "tracker_operator"],
+    ["tracker_operator", "human_approval"]
+  ],
+  "stop_condition": {
+    "type": "manual_confirmation_required",
+    "applies_to": [
+      "send_application",
+      "send_email",
+      "edit_external_profile",
+      "submit_external_form"
+    ]
+  }
+}

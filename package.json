@@ -1,0 +1,25 @@
+{
+  "name": "hh-ai-job-search-ops",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Public AI Operations case study for a structured HH.ru job search workflow.",
+  "scripts": {
+    "score": "node src/scoring/vacancy_score.example.js examples/sample_vacancies.csv examples/sample_scoring_output.json",
+    "report": "node src/reports/apply_report.example.js examples/sample_scoring_output.json examples/sample_apply_report.md",
+    "dashboard": "node src/dashboard/build_sample_dashboard.example.js examples/sample_scoring_output.json examples/sample_dashboard.html",
+    "privacy": "node scripts/privacy_check.example.js",
+    "check": "npm run score && npm run report && npm run dashboard && npm run privacy"
+  },
+  "keywords": [
+    "ai-operations",
+    "job-search",
+    "workflow-automation",
+    "multi-agent",
+    "human-in-the-loop"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
